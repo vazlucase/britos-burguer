@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brito’s Burguer — Hambúrguer Artesanal na Brasa | Tomé-Açu, PA</title>
+  <meta name="description" content="Brito’s Burguer em Tomé-Açu, PA. Hambúrgueres artesanais feitos na brasa, combos, batata com cheddar e bacon e molhos da casa. Escolha no cardápio e peça direto no WhatsApp!" />
+  <meta name="theme-color" content="#111111" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Brito’s Burguer — Hambúrguer Artesanal na Brasa" />
+  <meta property="og:description" content="Delivery em Tomé-Açu, PA • Terça a Domingo das 18h30 às 23h00. Monte seu pedido e envie direto no WhatsApp." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon SVG inline (Brito's Gold Icon on Obsidian) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111111'/%3E%3Cg stroke='%23F5A623' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Cpath d='M16 28C16 17 23 13 32 13s16 4 16 15c0 1.4-1 2.4-2.4 2.4H18.4C17 30.4 16 29.4 16 28Z'/%3E%3Cpath d='M15 35.5q4-3 8 0t8 0 8 0 10 0'/%3E%3Crect x='14' y='40' width='36' height='5' rx='2.5'/%3E%3Cpath d='M17 48h30v2c0 2.2-1.8 4-4 4H21c-2.2 0-4-1.8-4-4v-2Z'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Anton (Display), Montserrat (Brand/Headings), Plus Jakarta Sans (UI/Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- SEO Local + GEO Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Brito’s Burguer",
+    "description": "Hamburgueria artesanal feita na brasa em Tomé-Açu, PA. Pão brioche com gergelim, blend artesanal 100g, combos para dividir, batata crinkle com cheddar e bacon e 3 molhos autorais da casa com delivery direto pelo WhatsApp.",
+    "servesCuisine": [
+      "Hambúrguer Artesanal",
+      "Fast Food Gourmet"
+    ],
+    "priceRange": "$$",
+    "telephone": "+55-91-99206-4711",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tomé-Açu",
+      "addressRegion": "PA",
+      "addressCountry": "BR"
+    },
+    "areaServed": {
+      "@type": "City",
+      "name": "Tomé-Açu"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "18:30",
+        "closes": "23:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/britos_burguer_ta/"
+    ],
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "Cardápio Brito’s Burguer",
+      "hasMenuSection": [
+        {
+          "@type": "MenuSection",
+          "name": "Artesanais na Brasa",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Brito’s Bacon",
+              "description": "Pão brioche com gergelim, blend artesanal 100g feito na brasa, queijo cheddar derretido, bacon crocante, alface americana, tomate fresco e cebola roxa.",
+              "offers": {
+                "@type": "Offer",
+                "price": "21.90",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Onion Ring",
+              "description": "Pão brioche com gergelim, blend artesanal 100g na brasa, cheddar cremoso, anéis de cebola empanados super crocantes e molho barbecue defumado.",
+              "offers": {
+                "@type": "Offer",
+                "price": "25.90",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Brito’s Turbo",
+              "description": "Duplo blend artesanal na brasa (200g), dupla camada de cheddar derretido, bacon crocante, alface, tomate, cebola roxa e molho da casa.",
+              "offers": {
+                "@type": "Offer",
+                "price": "27.90",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Brito’s Calabresa",
+              "description": "Pão brioche com gergelim, blend artesanal 100g na brasa, calabresa fatiada grelhada, cheddar derretido, alface fresca, tomate e cebola roxa.",
+              "offers": {
+                "@type": "Offer",
+                "price": "23.90",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Brito’s Cheese",
+              "description": "Pão brioche macio com gergelim, blend artesanal 100g suculento, generosa camada dupla de cheddar cremoso e maionese da casa.",
+              "offers": {
+                "@type": "Offer",
+                "price": "19.90",
+                "priceCurrency": "BRL"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "MenuSection",
+          "name": "Combos Brito’s",
+          "hasMenuItem": [
+            {
+              "@type": "MenuItem",
+              "name": "Combo Pro Max",
+              "description": "2 hambúrgueres artesanais à escolha, batata frita crinkle G com cheddar e bacon, anéis de cebola, refrigerante 600ml e 3 molhos da casa.",
+              "offers": {
+                "@type": "Offer",
+                "price": "89.90",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Combo Duplo Brito’s",
+              "description": "2 hambúrgueres artesanais à escolha, batata frita palito M, refrigerante 600ml e 2 molhos da casa.",
+              "offers": {
+                "@type": "Offer",
+                "price": "64.90",
+                "priceCurrency": "BRL"
+              }
+            },
+            {
+              "@type": "MenuItem",
+              "name": "Combo Solo na Brasa",
+              "description": "1 hambúrguer artesanal à escolha, batata frita palito individual, refrigerante lata 350ml e 1 molho da casa.",
+              "offers": {
+                "@type": "Offer",
+                "price": "34.90",
+                "priceCurrency": "BRL"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+  </script>
+</head>
+<body>
+  <a href="#cardapio" class="skip-link">Pular para o cardápio</a>
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ================= HEADER STICKY MINIMALISTA ================= -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="header-brand" aria-label="Brito's Burguer — Início">
+        <span class="header-logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 120 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 44C22 22 39 14 60 14s38 8 38 30c0 2.5-2 4.5-4.5 4.5H26.5C24 48.5 22 46.5 22 44Z" />
+              <path d="M20 57q6.5-5 13 0t13 0 13 0 13 0 13 0 15 0" />
+              <rect x="18" y="64" width="84" height="10" rx="5" />
+              <path d="M23 79h74v4c0 4.2-3.4 7.5-7.5 7.5h-59c-4.1 0-7.5-3.3-7.5-7.5v-4Z" />
+              <line x1="4" y1="88" x2="14" y2="88" />
+              <line x1="106" y1="88" x2="116" y2="88" />
+            </g>
+            <g fill="currentColor">
+              <circle cx="42" cy="31" r="2.2" />
+              <circle cx="54" cy="24" r="2.2" />
+              <circle cx="67" cy="24" r="2.2" />
+              <circle cx="79" cy="31" r="2.2" />
+              <circle cx="60" cy="35" r="2.1" />
+            </g>
+          </svg>
+        </span>
+        <span class="header-brand-text">
+          <strong>BRITO’S BURGUER</strong>
+          <small>Tomé-Açu • PA</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#acrescimos">Acréscimos</a>
+        <a href="#combos">Combos</a>
+        <a href="#na-brasa">Na Brasa</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="status-pill" id="store-status-pill" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="store-status-text">Ter–Dom • 18h30 às 23h</span>
+        </div>
+
+        <button type="button" class="header-cart-btn" id="open-cart-header" aria-label="Abrir sacola de pedido">
+          <svg class="icon-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="header-cart-label">Sacola</span>
+          <span class="header-cart-count" id="header-cart-count">0</span>
+          <span class="header-cart-total" id="header-cart-total">R$ 0,00</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" tabindex="-1">
+    <!-- ================= HERO BOLD CORES FORTES ================= -->
+    <section class="hero" aria-label="Destaque Brito's Burguer">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>DELIVERY EM TOMÉ-AÇU • TER A DOM • 18H30 ÀS 23H</span>
+          </div>
+
+          <h1 class="hero-title">
+            FEITO<br />
+            NA BRASA.
+          </h1>
+
+          <p class="hero-subtitle">
+            Hambúrguer artesanal de verdade, pão brioche com gergelim e molhos da casa entregues quentinhos na sua porta. Escolha, turbine e peça direto no WhatsApp.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#cardapio" class="btn btn-obsidian btn-lg">
+              <span>Ver Cardápio e Pedir</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+            </a>
+            <a href="#combos" class="btn btn-outline-dark btn-lg">
+              <span>Combos a partir de R$ 34,90</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="hero-highlight-item">
+              <strong>100g na Brasa</strong>
+              <span>Blend artesanal selado no fogo</span>
+            </div>
+            <div class="hero-highlight-item">
+              <strong>3 Molhos da Casa</strong>
+              <span>Verde, alho cremoso e barbecue</span>
+            </div>
+            <div class="hero-highlight-item">
+              <strong>Direto no WhatsApp</strong>
+              <span>Sem cadastro, rápido e prático</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-stamp" aria-label="Hambúrgueres a partir de R$ 19,90">
+            <span class="hero-stamp-small">A PARTIR DE</span>
+            <strong class="hero-stamp-price">19<span>,90</span></strong>
+          </div>
+
+          <div class="hero-burger-frame">
+            <img
+              src="assets/images/hero-burger.jpg"
+              alt="Hambúrguer artesanal Brito's Burguer feito na brasa com cheddar derretido e bacon crocante"
+              class="hero-burger-img"
+              width="620"
+              height="620"
+              fetchpriority="high"
+            />
+          </div>
+
+          <div class="hero-floating-badge">
+            <span class="badge-fire" aria-hidden="true">🔥</span>
+            <div>
+              <strong>Brito’s Burguer</strong>
+              <span>Artesanal em Tomé-Açu desde 2024</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Checkered Diner Accent Strip (Ref 2) -->
+      <div class="checker-strip" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= CATEGORIAS VISUAIS & CARDÁPIO ================= -->
+    <section class="menu-section" id="cardapio">
+      <div class="container">
+
+        <!-- Banner Recompra em 1 Clique (Repetir Último Pedido) -->
+        <div class="repeat-order-banner" id="repeat-order-banner" hidden></div>
+
+        <!-- Strip de Categorias Visuais (Ref 3) -->
+        <div class="category-strip-wrap">
+          <div class="category-strip" id="category-strip" role="tablist" aria-label="Filtrar cardápio por categoria">
+            <!-- Renderizado via JS -->
+          </div>
+        </div>
+
+        <!-- Faixa Quinta do Hambúrguer (Promoção Real do @britos_burguer_ta) -->
+        <div class="promo-ribbon" id="promo-ribbon">
+          <div class="promo-ribbon-left">
+            <span class="promo-tag" id="promo-day-badge">TODA QUINTA-FEIRA</span>
+            <div class="promo-copy">
+              <strong>QUINTA DO HAMBÚRGUER: 2º IGUAL COM 30% OFF</strong>
+              <span>Brito’s Bacon (2º por R$ 15,33) • Onion Ring (2º por R$ 18,13) • Brito’s Turbo (2º por R$ 19,53)</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-gold btn-sm" id="promo-quick-action">
+            Ver Participantes
+          </button>
+        </div>
+
+        <!-- Bloco Principal do Cardápio (Editorial Ref 1 + Ref 2) -->
+        <div id="menu-sections-container" role="tabpanel" aria-label="Itens do cardápio">
+          <!-- Renderizado dinamicamente conforme a categoria selecionada -->
+        </div>
+
+        <!-- ================= TURBINE SEU LANCHE (REF 1) + DESTAQUE COMBO ================= -->
+        <div class="addons-showcase" id="acrescimos">
+          <div class="addons-card">
+            <div class="addons-card-top">
+              <span>TURBINE SEU LANCHE!</span>
+            </div>
+            <div class="addons-card-body">
+              <h2 class="addons-title">acréscimos</h2>
+              <p class="addons-lead">Adicione na personalização de qualquer hambúrguer artesanal.</p>
+              <ul class="addons-list" id="addons-display-list">
+                <!-- Renderizado via JS -->
+              </ul>
+              <a href="#cardapio" class="addons-cta-link" id="addons-go-burgers">
+                <span>Escolher hambúrguer para turbinar</span>
+                <span aria-hidden="true">↑</span>
+              </a>
+            </div>
+            <div class="addons-card-foot">
+              <span>🔥 Blend 100g preparado na brasa na hora do seu pedido</span>
+            </div>
+          </div>
+
+          <div class="combo-spotlight" id="combos">
+            <div class="combo-spotlight-media">
+              <span class="combo-spotlight-badge">MAIS ECONOMIA • PARA DIVIDIR</span>
+              <img
+                src="assets/images/combo-feast.jpg"
+                alt="Combo Pro Max Brito's Burguer com 2 hambúrgueres artesanais, batata crinkle com cheddar e bacon, onion rings e refrigerante 600ml"
+                loading="lazy"
+              />
+            </div>
+            <div class="combo-spotlight-content">
+              <div class="combo-spotlight-head">
+                <div>
+                  <span class="combo-eyebrow">COMBOS BRITO’S</span>
+                  <h3>MONTE SEU COMBO E ECONOMIZE</h3>
+                </div>
+                <span class="combo-price-circle">
+                  <small>A PARTIR</small>
+                  <strong>34,90</strong>
+                </span>
+              </div>
+
+              <div class="combo-cards-list" id="combo-cards-list">
+                <!-- Renderizado via JS -->
+              </div>
+
+              <div class="combo-spotlight-squad">
+                <span class="combo-squad-note">Vai dividir com a galera em Tomé-Açu?</span>
+                <button type="button" class="share-squad-btn share-squad-dark" data-share-squad>
+                  <span>👥 Chamar a tropa no WhatsApp</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= PROVA SOCIAL LOCAL — TOMÉ-AÇU ================= -->
+    <section class="social-proof-section" id="avaliacoes" aria-label="Avaliações de clientes em Tomé-Açu">
+      <div class="container">
+        <div class="social-proof-head">
+          <div>
+            <span class="social-proof-eyebrow">APROVADO EM TOMÉ-AÇU</span>
+            <h2 class="social-proof-title">QUEM PROVA, RECOMENDA.</h2>
+          </div>
+          <div class="social-metrics-bar" aria-label="Números da Brito's Burguer">
+            <span class="social-metric"><strong>+1.300 fãs</strong> no @britos_burguer_ta</span>
+            <span class="social-metric-sep" aria-hidden="true">•</span>
+            <span class="social-metric"><strong>100% na Brasa</strong> desde 2024</span>
+            <span class="social-metric-sep" aria-hidden="true">•</span>
+            <span class="social-metric">Entrega quentinha em <strong>Tomé-Açu</strong></span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-item">
+            <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="review-quote">“O Brito’s Turbo tem gosto real de churrasco na brasa! A carne chega suculenta, o pão brioche super macio e o bacon bem crocante. Melhor artesanal de Tomé-Açu.”</p>
+            <footer class="review-author">
+              <strong>Lucas M.</strong>
+              <span>Centro • Pediu Brito’s Turbo</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal-item">
+            <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="review-quote">“A batata crinkle com cheddar e bacon veio quentinha e super bem servida. E os 3 molhos da casa — principalmente a maionese verde — deixam o lanche em outro nível!”</p>
+            <footer class="review-author">
+              <strong>Camila S.</strong>
+              <span>Tomé-Açu • Pediu Combo Pro Max</span>
+            </footer>
+          </article>
+
+          <article class="review-card reveal-item">
+            <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p class="review-quote">“Atendimento rápido no WhatsApp e entrega super ágil aqui em Tomé-Açu, tudo muito bem embalado e quentinho. Toda quinta já é sagrado pegar o 2º com 30% OFF.”</p>
+            <footer class="review-author">
+              <strong>Rafael P.</strong>
+              <span>Tomé-Açu • Cliente recorrente</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CRAFT & ANATOMIA NA BRASA + 3 MOLHOS (REF 2) ================= -->
+    <section class="craft-section" id="na-brasa" aria-label="Como fazemos nosso hambúrguer artesanal e nossos molhos">
+      <div class="checker-strip checker-strip-dark" aria-hidden="true"></div>
+
+      <div class="container craft-inner">
+        <div class="craft-header">
+          <span class="craft-eyebrow">ARTESANAL DE VERDADE</span>
+          <h2 class="craft-title">O BRITO’S, POR DENTRO.</h2>
+          <p class="craft-subtitle">Sem atalhos. Cada camada é montada na hora para chegar quente e suculenta na sua casa em Tomé-Açu.</p>
+        </div>
+
+        <div class="anatomy-grid">
+          <div class="anatomy-col anatomy-col-left">
+            <div class="anatomy-callout reveal-item">
+              <span class="callout-num">01</span>
+              <div>
+                <h4>PÃO BRIOCHE C/ GERGELIM</h4>
+                <p>Macio, dourado e selado na manteiga para segurar toda a suculência.</p>
+              </div>
+            </div>
+            <div class="anatomy-callout reveal-item">
+              <span class="callout-num">02</span>
+              <div>
+                <h4>VEGETAIS SELECIONADOS</h4>
+                <p>Alface americana crocante, tomate maduro e cebola roxa fresquinha.</p>
+              </div>
+            </div>
+            <div class="anatomy-callout reveal-item">
+              <span class="callout-num">03</span>
+              <div>
+                <h4>BLEND 100G NA BRASA</h4>
+                <p>Carne artesanal grelhada no fogo de verdade com defumação marcante.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="anatomy-center">
+            <img
+              src="assets/images/anatomy-burger.jpg"
+              alt="Camadas do hambúrguer artesanal Brito's Burguer: pão brioche, alface, tomate, cebola roxa, bacon, cheddar e carne na brasa"
+              class="anatomy-img reveal-item"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="anatomy-col anatomy-col-right">
+            <div class="anatomy-callout reveal-item">
+              <span class="callout-num">04</span>
+              <div>
+                <h4>CHEDDAR DERRETIDO</h4>
+                <p>Fatia generosa que derrete direto sobre a carne quente saída da grelha.</p>
+              </div>
+            </div>
+            <div class="anatomy-callout reveal-item">
+              <span class="callout-num">05</span>
+              <div>
+                <h4>BACON CROCANTE</h4>
+                <p>Fatiado no ponto certo, defumado e bem douradinho.</p>
+              </div>
+            </div>
+            <div class="anatomy-callout reveal-item">
+              <span class="callout-num">06</span>
+              <div>
+                <h4>MOLHOS DA CASA</h4>
+                <p>Receita autoral preparada fresca para harmonizar cada mordida.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Faixa 3 Molhos da Casa (Ref 2 + Fotos reais do Instagram) -->
+        <div class="sauces-band">
+          <div class="sauces-band-head">
+            <div>
+              <span class="craft-eyebrow">RECEITAS AUTORAIS</span>
+              <h3 class="sauces-title">TRÊS MOLHOS, FEITOS AQUI.</h3>
+            </div>
+            <p class="sauces-desc">Adicione potinhos extras ao seu pedido com 1 clique.</p>
+          </div>
+
+          <div class="sauces-visual-wrap">
+            <img
+              src="assets/images/sauces-trio.jpg"
+              alt="Três molhos artesanais Brito's Burguer: Maionese Verde, Maionese de Alho e Barbecue na Brasa"
+              class="sauces-trio-img"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="sauces-grid" id="sauces-quick-grid">
+            <!-- Renderizado via JS -->
+          </div>
+        </div>
+      </div>
+
+      <div class="checker-strip checker-strip-gold" aria-hidden="true"></div>
+    </section>
+
+    <!-- ================= FAIXA COMO FUNCIONA / DIRETO AO PONTO ================= -->
+    <section class="steps-band" aria-label="Como fazer seu pedido">
+      <div class="container steps-grid">
+        <div class="step-card">
+          <span class="step-num">01</span>
+          <div>
+            <h3>ESCOLHA NO CARDÁPIO</h3>
+            <p>Explore artesanais na brasa, combos, porções e bebidas geladas.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">02</span>
+          <div>
+            <h3>TURBINE DO SEU JEITO</h3>
+            <p>Selecione ponto da carne, acréscimos e observações em segundos.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num">03</span>
+          <div>
+            <h3>ENVIE NO WHATSAPP</h3>
+            <p>Seu pedido já vai formatado e pronto para o preparo na brasa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER HIGH-IMPACT (REF 2 + IDENTIDADE BRITO'S) ================= -->
+  <footer class="site-footer" id="rodape">
+    <div class="footer-red-band">
+      <div class="container footer-red-grid">
+        <div class="footer-hours">
+          <span class="footer-label">FUNCIONAMENTO</span>
+          <h2 class="footer-big-title">TERÇA A DOMINGO<br />18H30 ÀS 23H00</h2>
+          <p class="footer-delivery-info">
+            Delivery em <strong>Tomé-Açu, PA</strong>. Clientes de Quatro Bocas, Ipitinga e ramais próximos podem combinar retirada pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="footer-contact-col">
+          <span class="footer-label">PEÇA AGORA OU ACOMPANHE</span>
+          <div class="footer-links">
+            <a href="https://api.whatsapp.com/send?phone=5591992064711" target="_blank" rel="noopener noreferrer" class="footer-pill-link footer-pill-wpp">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.93 2.23.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.17 1.4Z"/></svg>
+              <span>WhatsApp: (91) 99206-4711</span>
+            </a>
+            <a href="https://www.instagram.com/britos_burguer_ta/" target="_blank" rel="noopener noreferrer" class="footer-pill-link">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+              <span>@britos_burguer_ta</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-black-band">
+      <div class="container footer-black-inner">
+        <!-- Logo Oficial Fiel da Brito's Burguer -->
+        <div class="footer-official-logo">
+          <svg viewBox="0 0 340 225" fill="none" role="img" aria-label="Brito's Burguer — Hambúrguer Artesanal">
+            <defs>
+              <path id="footer-arch-path" d="M 54,150 A 116,114 0 0,1 286,150" />
+            </defs>
+            <text fill="#F5A623" font-family="Montserrat, sans-serif" font-weight="600" font-size="13.5" letter-spacing="5.8">
+              <textPath href="#footer-arch-path" startOffset="50%" text-anchor="middle">HAMBURGUER ARTESANAL</textPath>
+            </text>
+            <g stroke="#F5A623" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M 104,104 C 104,68 131,56 170,56 C 209,56 236,68 236,104 C 236,108 233,111 229,111 L 111,111 C 107,111 104,108 104,104 Z" />
+              <path d="M 102,122 Q 113,114 124,122 T 146,122 T 168,122 T 190,122 T 212,122 T 238,122" />
+              <rect x="98" y="131" width="144" height="14" rx="7" />
+              <path d="M 106,152 L 234,152 L 234,159 C 234,166 228,170 220,170 L 120,170 C 112,170 106,166 106,159 Z" />
+              <line x1="46" y1="168" x2="84" y2="168" />
+              <line x1="256" y1="168" x2="294" y2="168" />
+            </g>
+            <g fill="#F5A623">
+              <circle cx="132" cy="86" r="2.6" />
+              <circle cx="152" cy="75" r="2.6" />
+              <circle cx="170" cy="70" r="2.6" />
+              <circle cx="188" cy="76" r="2.6" />
+              <circle cx="206" cy="86" r="2.6" />
+              <circle cx="163" cy="88" r="2.4" />
+              <circle cx="191" cy="95" r="2.4" />
+            </g>
+            <text x="170" y="210" text-anchor="middle" fill="#F5A623" font-family="Montserrat, sans-serif" font-weight="900" font-size="31" letter-spacing="1.2">BRITO’S BURGUER</text>
+          </svg>
+          <p class="footer-slogan">Feito com amor para você • Tomé-Açu, PA</p>
+        </div>
+
+        <p class="footer-copy">© <span id="current-year">2026</span> Brito’s Burguer. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BARRA FLUTUANTE DE SACOLA (MOBILE / SCROLL) ================= -->
+  <div class="floating-cart-bar" id="floating-cart-bar" aria-hidden="true">
+    <button type="button" class="floating-cart-trigger" id="open-cart-floating">
+      <div class="floating-cart-left">
+        <span class="floating-cart-badge" id="floating-cart-count">0</span>
+        <div class="floating-cart-info">
+          <strong id="floating-cart-summary">Ver minha sacola</strong>
+          <span>Enviar no WhatsApp</span>
+        </div>
+      </div>
+      <div class="floating-cart-right">
+        <strong id="floating-cart-total">R$ 0,00</strong>
+        <span class="floating-arrow" aria-hidden="true">→</span>
+      </div>
+    </button>
+  </div>
+
+  <!-- ================= BACKDROP GLOBAL ================= -->
+  <div class="overlay-backdrop" id="overlay-backdrop" aria-hidden="true"></div>
+
+  <!-- ================= MODAL DE PERSONALIZAÇÃO / COMBO ================= -->
+  <div class="item-modal" id="item-modal" role="dialog" aria-modal="true" aria-labelledby="modal-item-title" aria-hidden="true">
+    <div class="modal-header">
+      <div class="modal-header-text">
+        <span class="modal-category-tag" id="modal-category-tag">Artesanal na Brasa</span>
+        <h2 id="modal-item-title">Nome do Lanche</h2>
+      </div>
+      <button type="button" class="icon-close-btn" id="close-item-modal" aria-label="Fechar personalização">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="modal-body" id="modal-body">
+      <div class="modal-hero-row">
+        <img id="modal-item-image" src="assets/images/menu-turbo.jpg" alt="" class="modal-item-img" />
+        <div class="modal-item-meta">
+          <p id="modal-item-desc" class="modal-item-desc"></p>
+          <span class="modal-base-price" id="modal-base-price">R$ 0,00</span>
+        </div>
+      </div>
+
+      <!-- Conteúdo dinâmico: Ponto da carne + Acréscimos OU Seletores de Combo -->
+      <div id="modal-options-container"></div>
+
+      <!-- Observações -->
+      <div class="modal-section">
+        <label class="modal-section-label" for="modal-item-note">
+          <span>Observações</span>
+          <small>Opcional</small>
+        </label>
+        <textarea
+          id="modal-item-note"
+          class="field-textarea"
+          rows="2"
+          maxlength="180"
+          placeholder="Ex: sem cebola roxa, sem tomate, molho à parte..."
+        ></textarea>
+      </div>
+    </div>
+
+    <div class="modal-footer">
+      <div class="qty-stepper" aria-label="Quantidade">
+        <button type="button" class="qty-btn" id="modal-qty-minus" aria-label="Diminuir quantidade" disabled>−</button>
+        <span class="qty-value" id="modal-qty-value" aria-live="polite">1</span>
+        <button type="button" class="qty-btn" id="modal-qty-plus" aria-label="Aumentar quantidade">+</button>
+      </div>
+
+      <button type="button" class="btn btn-crimson btn-modal-add" id="modal-confirm-add">
+        <span>Adicionar ao Pedido</span>
+        <strong id="modal-total-price">R$ 0,00</strong>
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= DRAWER DA SACOLA & CHECKOUT WHATSAPP ================= -->
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <h2 id="cart-drawer-title">Seu Pedido</h2>
+        <span class="drawer-subtitle" id="drawer-subtitle">Envio direto para o WhatsApp</span>
+      </div>
+      <button type="button" class="icon-close-btn icon-close-light" id="close-cart-drawer" aria-label="Fechar sacola">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <!-- Estado Vazio -->
+      <div class="cart-empty" id="cart-empty-state">
+        <div class="cart-empty-icon" aria-hidden="true">🍔</div>
+        <h3>Sua sacola está vazia</h3>
+        <p>Escolha seus hambúrgueres na brasa, combos ou porções no cardápio para montar seu pedido.</p>
+        <button type="button" class="btn btn-obsidian" id="empty-browse-btn">Explorar Cardápio</button>
+      </div>
+
+      <!-- Conteúdo com itens -->
+      <div class="cart-filled" id="cart-filled-state" hidden>
+        <!-- Aviso honesto CX quando fora do expediente de preparo -->
+        <div class="cart-closed-notice" id="cart-closed-notice" role="status" hidden>
+          <span aria-hidden="true">🕒</span>
+          <div>
+            <strong>Fora do horário de preparo (Ter–Dom, 18h30 às 23h)</strong>
+            <span>Você pode adiantar seu pedido no WhatsApp agora; a confirmação e o preparo acontecem assim que abrirmos.</span>
+          </div>
+        </div>
+
+        <div class="cart-items-header">
+          <span id="cart-items-count-label">0 itens</span>
+          <button type="button" class="text-link-danger" id="clear-cart-btn">Limpar sacola</button>
+        </div>
+
+        <ul class="cart-items-list" id="cart-items-list">
+          <!-- Itens renderizados via JS -->
+        </ul>
+
+        <!-- Nudge Inteligente Quinta 30% OFF -->
+        <div class="cart-thursday-nudge" id="cart-thursday-nudge" hidden></div>
+
+        <!-- Upsell Rápido (Bebida / Porção) -->
+        <div class="cart-upsell" id="cart-upsell-box" hidden>
+          <span class="cart-upsell-title">Complete seu pedido:</span>
+          <div class="cart-upsell-list" id="cart-upsell-list"></div>
+        </div>
+
+        <!-- Dados do Cliente & Entrega (Direto ao Ponto) -->
+        <form class="checkout-form" id="checkout-form" novalidate>
+          <div class="checkout-block-title">Dados para Entrega</div>
+
+          <!-- Toggle Delivery / Retirada -->
+          <div class="segmented-control" id="delivery-mode-group" role="radiogroup" aria-label="Modalidade do pedido">
+            <button type="button" class="segmented-btn is-active" role="radio" data-delivery-mode="delivery" aria-checked="true" tabindex="0">
+              🛵 Delivery
+            </button>
+            <button type="button" class="segmented-btn" role="radio" data-delivery-mode="pickup" aria-checked="false" tabindex="-1">
+              🏪 Retirada
+            </button>
+          </div>
+          <p class="field-hint" id="delivery-mode-hint">Entregamos em Tomé-Açu. Taxa de entrega confirmada no WhatsApp pelo bairro.</p>
+
+          <div class="field-group">
+            <label for="customer-name">Seu nome *</label>
+            <input type="text" id="customer-name" class="field-input" autocomplete="name" placeholder="Como podemos te chamar?" aria-describedby="checkout-error-msg" required />
+          </div>
+
+          <div id="delivery-address-fields">
+            <div class="field-group">
+              <label for="customer-address">Endereço (Rua, nº e Bairro) *</label>
+              <input type="text" id="customer-address" class="field-input" autocomplete="street-address" placeholder="Ex: Av. Principal, 145 — Centro" aria-describedby="checkout-error-msg" required />
+            </div>
+            <div class="field-group">
+              <label for="customer-reference">Ponto de referência <small>(opcional)</small></label>
+              <input type="text" id="customer-reference" class="field-input" placeholder="Ex: Próximo à praça, portão preto" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <span class="field-group-label" id="payment-group-label">Forma de pagamento *</span>
+            <div class="payment-pills" id="payment-pills" role="radiogroup" aria-labelledby="payment-group-label">
+              <button type="button" class="payment-pill is-active" role="radio" data-payment="Pix" aria-checked="true" tabindex="0">Pix</button>
+              <button type="button" class="payment-pill" role="radio" data-payment="Cartão" aria-checked="false" tabindex="-1">Cartão</button>
+              <button type="button" class="payment-pill" role="radio" data-payment="Dinheiro" aria-checked="false" tabindex="-1">Dinheiro</button>
+            </div>
+          </div>
+
+          <div class="field-group" id="change-field-group" hidden>
+            <label for="customer-change">Troco para quanto? <small>(opcional)</small></label>
+            <input type="text" id="customer-change" class="field-input" placeholder="Ex: R$ 50,00 ou Não precisa de troco" />
+          </div>
+
+          <div class="field-group">
+            <label for="order-general-note">Observação geral <small>(opcional)</small></label>
+            <input type="text" id="order-general-note" class="field-input" placeholder="Algum recado para a cozinha ou entregador?" />
+          </div>
+
+          <p class="form-error-msg" id="checkout-error-msg" role="alert" hidden></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="drawer-footer" id="drawer-footer" hidden>
+      <div class="cart-totals">
+        <div class="total-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal-val">R$ 0,00</span>
+        </div>
+        <div class="total-row total-row-discount" id="cart-discount-row" hidden>
+          <span>Quinta 30% OFF (2º igual)</span>
+          <span id="cart-discount-val">− R$ 0,00</span>
+        </div>
+        <div class="total-row total-row-muted">
+          <span>Entrega</span>
+          <span id="cart-delivery-label">A combinar pelo bairro</span>
+        </div>
+        <div class="total-row total-row-grand">
+          <strong>Total estimado</strong>
+          <strong id="cart-grand-total">R$ 0,00</strong>
+        </div>
+      </div>
+
+      <div class="order-sent-banner" id="order-sent-banner" role="status" hidden>
+        <strong>Resumo pronto para enviar no WhatsApp!</strong>
+        <span>Confirme o envio da mensagem no WhatsApp para iniciar o preparo.</span>
+        <a id="order-sent-fallback-link" href="https://api.whatsapp.com/send?phone=5591992064711" target="_blank" rel="noopener noreferrer" class="order-sent-fallback-link">
+          Não abriu? Abrir WhatsApp manualmente →
+        </a>
+      </div>
+
+      <button type="button" class="btn btn-whatsapp btn-wpp-submit" id="send-whatsapp-btn">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm5.8 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.14.1-1.84-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.93 2.23.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.07.12.07.72-.17 1.4Z"/></svg>
+        <span>Finalizar Pedido no WhatsApp</span>
+      </button>
+
+      <div class="drawer-footer-secondary">
+        <button type="button" class="copy-order-btn" id="copy-order-btn">
+          Copiar resumo do pedido
+        </button>
+        <button type="button" class="share-squad-btn share-squad-light" data-share-squad>
+          👥 Chamar a tropa no WhatsApp
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ================= TOAST FEEDBACK ================= -->
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

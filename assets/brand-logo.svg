@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 225" fill="none" role="img" aria-label="Brito's Burguer - Hambúrguer Artesanal">
+  <defs>
+    <path id="britos-arch-path" d="M 54,150 A 116,114 0 0,1 286,150" />
+  </defs>
+  <!-- Arched subtitle -->
+  <text fill="#F5A623" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="13.5" letter-spacing="5.8">
+    <textPath href="#britos-arch-path" startOffset="50%" text-anchor="middle">HAMBURGUER ARTESANAL</textPath>
+  </text>
+
+  <!-- Minimalist line-art burger -->
+  <g stroke="#F5A623" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Top dome bun -->
+    <path d="M 104,104 C 104,68 131,56 170,56 C 209,56 236,68 236,104 C 236,108 233,111 229,111 L 111,111 C 107,111 104,108 104,104 Z" />
+    <!-- Wavy lettuce / cheese layer -->
+    <path d="M 102,122 Q 113,114 124,122 T 146,122 T 168,122 T 190,122 T 212,122 T 238,122" />
+    <!-- Artisan flame-grilled patty -->
+    <rect x="98" y="131" width="144" height="14" rx="7" />
+    <!-- Bottom bun -->
+    <path d="M 106,152 L 234,152 L 234,159 C 234,166 228,170 220,170 L 120,170 C 112,170 106,166 106,159 Z" />
+    <!-- Flanking signature baseline accents -->
+    <line x1="46" y1="168" x2="84" y2="168" />
+    <line x1="256" y1="168" x2="294" y2="168" />
+  </g>
+
+  <!-- Sesame dots -->
+  <g fill="#F5A623">
+    <circle cx="132" cy="86" r="2.6" />
+    <circle cx="152" cy="75" r="2.6" />
+    <circle cx="170" cy="70" r="2.6" />
+    <circle cx="188" cy="76" r="2.6" />
+    <circle cx="206" cy="86" r="2.6" />
+    <circle cx="163" cy="88" r="2.4" />
+    <circle cx="191" cy="95" r="2.4" />
+  </g>
+
+  <!-- Brand Wordmark -->
+  <text x="170" y="210" text-anchor="middle" fill="#F5A623" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-weight="900" font-size="31" letter-spacing="1.2">BRITO’S BURGUER</text>
+</svg>
